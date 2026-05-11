@@ -64,7 +64,7 @@ This project was built to simulate the kind of fraud monitoring and detection wo
 ```
 credit-card-fraud-risk-analysis/
 │
-├── Credit_Card_Fraud_Risk_Analysis.pbix   # Power BI dashboard file
+├── credit-card-fraud-risk-analysis.pbix   # Power BI dashboard file
 ├── preview.png                             # Dashboard screenshot
 └── README.md                               # Project documentation
 ```
